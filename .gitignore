@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+.DS_Store
+catalog.json
+new_levels.json
+*.log
+.claude/

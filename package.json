@@ -1,0 +1,24 @@
+{
+  "name": "zombie-escape-maze-generator",
+  "version": "1.0.0",
+  "description": "Level generator and BFS solver for Zombie Escape Online. Generates, validates, and scores grid puzzles across 5 difficulty tiers.",
+  "scripts": {
+    "generate": "node generate_catalog.js",
+    "generate:batch": "node generate_batch.js",
+    "generate:parallel": "node generate_parallel.js",
+    "verify": "node verify_current_levels.js",
+    "example": "node gen.js"
+  },
+  "keywords": [
+    "maze-generator",
+    "puzzle-generator",
+    "bfs-solver",
+    "level-design",
+    "procedural-generation",
+    "zombie-escape"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
